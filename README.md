@@ -1,10 +1,10 @@
 # wred-pagination
 
 Bounded pagination parameters, response helpers, and optional SQLAlchemy adapters.
-Python 3.11+, Wred 0.13–0.15.
+Python 3.11+, Wred 0.13–0.16.
 
 ```sh
-pip install './extensions/wred-pagination[sqlalchemy]'
+pip install 'wred-pagination[sqlalchemy]'
 ```
 
 ```python
